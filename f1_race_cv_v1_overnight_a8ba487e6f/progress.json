@@ -1,0 +1,62 @@
+{
+  "CatBoost": {
+    "finished_trials": 80,
+    "completed_trials": 79,
+    "best_cv_mae_ms": 2773.012203448359
+  },
+  "Ridge": {
+    "finished_trials": 80,
+    "completed_trials": 80,
+    "best_cv_mae_ms": 2823.369631134094
+  },
+  "Lasso": {
+    "finished_trials": 80,
+    "completed_trials": 80,
+    "best_cv_mae_ms": 2852.345805752791
+  },
+  "SVR": {
+    "finished_trials": 67,
+    "completed_trials": 65,
+    "best_cv_mae_ms": 2707.719037066823
+  },
+  "KNN": {
+    "finished_trials": 80,
+    "completed_trials": 80,
+    "best_cv_mae_ms": 3004.867696831025
+  },
+  "MLP": {
+    "finished_trials": 17,
+    "completed_trials": 14,
+    "best_cv_mae_ms": 3258.510080361737
+  },
+  "ElasticNet": {
+    "finished_trials": 80,
+    "completed_trials": 80,
+    "best_cv_mae_ms": 3407.7665421640017
+  },
+  "Decision Tree": {
+    "finished_trials": 67,
+    "completed_trials": 65,
+    "best_cv_mae_ms": 7722.519474819688
+  },
+  "Random Forest": {
+    "finished_trials": 56,
+    "completed_trials": 56,
+    "best_cv_mae_ms": 2639.2853467751797
+  },
+  "Gradient Boosting": {
+    "finished_trials": 66,
+    "completed_trials": 66,
+    "best_cv_mae_ms": 3171.051220006227
+  },
+  "XGBoost": {
+    "finished_trials": 80,
+    "completed_trials": 80,
+    "best_cv_mae_ms": 3082.7418212890625
+  },
+  "LightGBM": {
+    "finished_trials": 80,
+    "completed_trials": 80,
+    "best_cv_mae_ms": 3068.872106028359
+  }
+}
